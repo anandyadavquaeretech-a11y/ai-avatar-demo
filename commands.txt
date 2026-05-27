@@ -1,0 +1,17 @@
+# Commands to setup and run the AI Avatar Framework
+
+# 1. Navigate to the project directory
+cd /Users/adityarajsingh/ai-avatar
+
+# 2. Install dependencies (already completed by agent, but here for reference)
+npm install
+
+# 3. Start the development server
+npm run dev
+
+# 4. Open in Browser
+# Open http://localhost:3000 in your web browser.
+
+# 5. Build for production (optional)
+npm run build
+npm run start
